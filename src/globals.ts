@@ -73,6 +73,7 @@ export const ZHIPU: string = 'zhipu';
 export const NOVITA_AI: string = 'novita-ai';
 export const MONSTERAPI: string = 'monsterapi';
 export const DEEPSEEK: string = 'deepseek';
+export const N1N: string = 'n1n';
 export const PREDIBASE: string = 'predibase';
 export const TRITON: string = 'triton';
 export const VOYAGE: string = 'voyage';
@@ -146,6 +147,7 @@ export const VALID_PROVIDERS = [
   NOVITA_AI,
   MONSTERAPI,
   DEEPSEEK,
+  N1N,
   PREDIBASE,
   TRITON,
   VOYAGE,
