@@ -31,6 +31,7 @@ import ZhipuConfig from './zhipu';
 import NovitaAIConfig from './novita-ai';
 import MonsterAPIConfig from './monsterapi';
 import DeepSeekAPIConfig from './deepseek';
+import N1NConfig from './n1n';
 import PredibaseConfig from './predibase';
 import TritonConfig from './triton/';
 import VoyageConfig from './voyage';
@@ -108,6 +109,7 @@ const Providers: { [key: string]: ProviderConfigs } = {
   'novita-ai': NovitaAIConfig,
   monsterapi: MonsterAPIConfig,
   deepseek: DeepSeekAPIConfig,
+  n1n: N1NConfig,
   predibase: PredibaseConfig,
   triton: TritonConfig,
   voyage: VoyageConfig,
